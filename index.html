@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registered Students</title>
+
+    <!-- styles -->
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Student Details form -->
+    <form>
+        <fieldset>
+            <legend>Student Details</legend>
+            First name:<br>
+            <input id="first-name" type="text" name="firstname">
+            <br><br>
+            Surname:<br>
+            <input id="surname-name" type="text" name="lastname">
+            <br><br>
+            Registered:<br> 
+            <input id="registered" type="radio" name="registered" checked> Yes
+            <input id="not-registered" type="radio" name="registered"> No
+            <br><br>
+            <!-- don't use type submit or the page will be reloaded -->
+            <input type="button" value="Add Student" onclick="addStudent()">
+        </fieldset>
+    </form>
+    <br>
+
+    <!-- List of students -->
+    <h1>Students List</h1>
+    <div id="student-list">
+        <!-- this is where the JavaScript adds the students -->
+        <!-- e.g. <div class="not-registered">1. John Bob - Not Registered</div> -->
+    </div>
+    
+    <!-- scripts - put at the end so it's run last -->
+    <script src="script.js"></script>
+</body>
+
+</html>

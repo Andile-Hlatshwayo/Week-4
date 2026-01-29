@@ -1,0 +1,18 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* giving the legend tag the same styling as the h1 tag */
+legend {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.registered {
+    color: green;
+}
+
+.not-registered {
+    color: red;
+}
